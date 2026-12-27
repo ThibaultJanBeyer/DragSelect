@@ -6,8 +6,8 @@ export const SectionPricing: React.FC<{}> = () => (
   <>
     <div className={styles.container}>
       <a
-        href="https://tjb.lemonsqueezy.com/checkout/buy/b0d95d57-384f-4e41-8d2e-5318e0d9c7c4?embed=1"
-        className={`lemonsqueezy-button ${styles.boxAlt}`}
+        href="https://buy.stripe.com/fZu7sN3CU34x1SIew90VO00"
+        className={styles.boxAlt}
       >
         <div className={`${styles.boxInner}`}>
           <h3 className={styles.title}>Startup</h3>
@@ -62,8 +62,8 @@ export const SectionPricing: React.FC<{}> = () => (
         </div>
       </a>
       <a
-        href="https://tjb.lemonsqueezy.com/checkout/buy/9f10f1b1-c11a-468b-9c51-f76ddc8784e7?embed=1"
-        className={`lemonsqueezy-button ${styles.box}`}
+        href="https://buy.stripe.com/3cI7sNa1icF79la3Rv0VO01"
+        className={styles.box}
       >
         <div className={`${styles.boxInner}`}>
           <h3 className={styles.title}>Enterprise</h3>

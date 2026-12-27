@@ -1,0 +1,21 @@
+name = "dragselect-license"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[observability]
+enabled = true
+
+[vars]
+# Needs a domain verified in Resend.
+EMAIL_FROM = "DragSelect <license@dragselect.com>"
+# Gets every key in BCC, and is the reply-to address.
+OWNER_EMAIL = "thibault.beyer@gmail.com"
+# Comma-separated Payment Link ids (plink_…). Other purchases on the same
+# Stripe account are ignored. Empty = every paid checkout gets a key.
+PAYMENT_LINK_IDS = "plink_1UrKQ1PW0U3V14jYMqB3mKA1,plink_1UrKQ2PW0U3V14jY2NWlkGgw"
+
+# Secrets, set once with `npx wrangler secret put <NAME>`:
+#   STRIPE_WEBHOOK_SECRET  signing secret of the webhook endpoint (whsec_…)
+#   STRIPE_SECRET_KEY      restricted key: Checkout Sessions read, PaymentIntents write
+#   RESEND_API_KEY
+#   LICENSE_SECRET         any long random string; never change it
